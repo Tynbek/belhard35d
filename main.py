@@ -118,8 +118,8 @@
 # print(text.partition('python'))
 # print(text.rpartition('python'))
 
-text = 'hello java java java'
-print('java' not  in text)
+# text = 'hello java java java'
+# print('java' not  in text)
 
 # a = 15
 # b = 1
@@ -129,6 +129,8 @@ print('java' not  in text)
 # print(a)
 # # print(b)
 # print(c)
+# name = 'alex'
+# age = 35
 # text = 'Hello %(name)s, age %(age)d' % {'name': name,'age': age}
 # print(text)
 # text2 = 'Hello {name}, age {age}'.format(name=name, age=age)
